@@ -8,7 +8,7 @@ A responsive, static portfolio website showcasing three flagship projects:
 
 Dummy/practice projects are intentionally excluded.
 
-The site also includes the Honours Diploma in Full Stack Development credential, a complete skills section, verified social links, email contact, a floating back-to-top control, active-section navigation, and a downloadable one-page CV at `/assets/download/Deekshith-R-CV.pdf`. The public CV omits the personal phone number; it includes the institutional email address.
+The site also includes the Honours Diploma in Full Stack Development credential, a complete skills section, verified social links, email contact, a floating back-to-top control, and active-section navigation. A CV download will be added after a replacement CV is supplied and approved for public use.
 
 ## Stack
 
@@ -45,4 +45,4 @@ The included `vercel.json` applies clean URLs, basic security headers, and asset
 - Project illustrations are original CSS/SVG artwork made for this portfolio; they are not screenshots of the actual products.
 - STP's demo link opens its public sign-in page. Access to the workspace may require an account.
 - AI Research Assistant and StatusPulse source/demo links are omitted until public destinations are confirmed.
-- Add verified contact details and a resume download link only after confirming the intended public information.
+- Add a CV download link only after the replacement CV is supplied and approved for public use.
