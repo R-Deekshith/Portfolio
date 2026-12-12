@@ -351,3 +351,39 @@ html body .hero .social-links > a.social-link > svg {
   flex: 0 0 20px !important;
   overflow: hidden !important;
 }
+
+
+/* Keep hero social icons aligned with the left edge of the hero action buttons. */
+html body .hero .social-links {
+  width: fit-content !important;
+  justify-content: flex-start !important;
+  margin-left: 0 !important;
+  margin-top: 24px !important;
+  gap: 12px !important;
+}
+html body .hero .social-links > .social-link-static {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  width: 48px !important;
+  height: 48px !important;
+  min-width: 48px !important;
+  min-height: 48px !important;
+  max-width: 48px !important;
+  max-height: 48px !important;
+  flex: 0 0 48px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border-radius: 50% !important;
+}
+html body .hero .social-links > .social-link-static > svg {
+  display: block !important;
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px !important;
+  min-height: 20px !important;
+  max-width: 20px !important;
+  max-height: 20px !important;
+  flex: 0 0 20px !important;
+}
