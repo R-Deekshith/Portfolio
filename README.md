@@ -19,13 +19,13 @@ There are no runtime packages, build tools, or environment variables required.
 
 ## Run locally
 
-Open \`index.html\` directly in a browser, or start a small local server from the repository root:
+Open `index.html` directly in a browser, or start a small local server from the repository root:
 
-\`\`\`bash
+```bash
 python3 -m http.server 8080
-\`\`\`
+```
 
-Then visit \`http://localhost:8080\`.
+Then visit `http://localhost:8080`.
 
 ## Deploy to Vercel
 
@@ -36,11 +36,11 @@ Import this repository into Vercel and use the repository root as the project ro
 - Output directory: leave empty / project root
 - Install command: leave empty
 
-The included \`vercel.json\` applies clean URLs, basic security headers, and asset caching.
+The included `vercel.json` applies clean URLs, basic security headers, and asset caching.
 
 ## Notes
 
 - Project illustrations are original CSS/SVG artwork made for this portfolio; they are not screenshots of the actual products.
-- STP's demo link opens its public sign-in page. Access to the application workspace may require an account.
+- STP's demo link opens its public sign-in page. Access to the workspace may require an account.
 - AI Research Assistant and StatusPulse source/demo links are omitted until public destinations are confirmed.
 - Add verified contact details and a resume download link only after confirming the intended public information.
