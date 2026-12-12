@@ -369,3 +369,33 @@ html body .hero .hero-grid .hero-copy .social-links {
 html body .hero .hero-grid .hero-copy .social-links > a.social-link {
   flex: 0 0 48px !important;
 }
+
+
+/* Display-only GitHub and LinkedIn icons, aligned with the hero action button. */
+html body .hero .social-links > span.social-link-static {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  width: 48px !important;
+  height: 48px !important;
+  min-width: 48px !important;
+  min-height: 48px !important;
+  max-width: 48px !important;
+  max-height: 48px !important;
+  flex: 0 0 48px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border-radius: 50% !important;
+}
+html body .hero .social-links > span.social-link-static > svg {
+  display: block !important;
+  box-sizing: border-box !important;
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px !important;
+  min-height: 20px !important;
+  max-width: 20px !important;
+  max-height: 20px !important;
+  flex: 0 0 20px !important;
+}
