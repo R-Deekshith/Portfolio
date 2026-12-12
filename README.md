@@ -8,6 +8,8 @@ A responsive, static portfolio website showcasing three flagship projects:
 
 Dummy/practice projects are intentionally excluded.
 
+The site also includes the Honours Diploma in Full Stack Development credential, a complete skills section, verified social links, email contact, a floating back-to-top control, active-section navigation, and a downloadable one-page CV at `/assets/download/Deekshith-R-CV.pdf`. The public CV omits the personal phone number; it includes the institutional email address.
+
 ## Stack
 
 - HTML
