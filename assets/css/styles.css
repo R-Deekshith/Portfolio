@@ -352,3 +352,20 @@ html body .hero .social-links > a.social-link > svg {
   overflow: hidden !important;
 }
 
+
+
+/* Align GitHub and LinkedIn hero icons with the left edge of the primary action button. */
+html body .hero .hero-grid .hero-copy .social-links {
+  display: flex !important;
+  width: max-content !important;
+  max-width: 100% !important;
+  align-self: flex-start !important;
+  justify-content: flex-start !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+  margin-top: 24px !important;
+  gap: 12px !important;
+}
+html body .hero .hero-grid .hero-copy .social-links > a.social-link {
+  flex: 0 0 48px !important;
+}
