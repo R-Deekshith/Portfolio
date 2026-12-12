@@ -13,6 +13,7 @@
   const dialogLink = document.querySelector("#dialog-link");
   const dialogClose = document.querySelector(".dialog-close");
   const year = document.querySelector("#current-year");
+  const backToTop = document.querySelector("#back-to-top");
 
   const projects = {
     research: {
@@ -66,6 +67,34 @@
   };
   updateHeader();
   window.addEventListener("scroll", updateHeader, { passive: true });
+
+  const trackedNavLinks = navLinks
+    ? Array.from(navLinks.querySelectorAll('a[href^="#"]')).filter((link) => document.querySelector(link.getAttribute("href")))
+    : [];
+  const updateScrollControls = () => {
+    const marker = window.scrollY + Math.min(180, window.innerHeight * 0.24);
+    let activeId = "";
+    trackedNavLinks.forEach((link) => {
+      const target = document.querySelector(link.getAttribute("href"));
+      if (target && target.offsetTop <= marker) activeId = target.id;
+    });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 3 && trackedNavLinks.length) {
+      activeId = trackedNavLinks[trackedNavLinks.length - 1].getAttribute("href").slice(1);
+    }
+    trackedNavLinks.forEach((link) => {
+      const active = link.getAttribute("href") === "#" + activeId;
+      link.classList.toggle("is-active", active);
+      if (active) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+    if (backToTop) backToTop.classList.toggle("is-visible", window.scrollY > 420);
+  };
+  updateScrollControls();
+  window.addEventListener("scroll", updateScrollControls, { passive: true });
+  window.addEventListener("resize", updateScrollControls);
+  if (backToTop) {
+    backToTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  }
 
   const closeNavigation = () => {
     if (!navToggle || !navLinks) return;
