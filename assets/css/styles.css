@@ -149,6 +149,16 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 .about-copy p { color: var(--muted); font-size: 13px; line-height: 1.9; }
 .about-copy .about-lead { margin-top: 0; color: #e1eafa; font-size: 17px; line-height: 1.75; }
 .principles { display: grid; gap: 0; margin-top: 31px; border-top: 1px solid var(--line); }
+.about-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: 27px;
+}
+.about-actions .button {
+  min-width: 132px;
+}
+
 .principle { display: grid; grid-template-columns: 42px 1fr; gap: 14px; padding: 17px 0; border-bottom: 1px solid var(--line); }
 .principle-number { padding-top: 2px; color: var(--cyan); font-size: 9px; font-weight: 800; letter-spacing: .12em; }
 .principle h3 { margin: 0; color: #e8effb; font-size: 13px; }

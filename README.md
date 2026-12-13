@@ -38,7 +38,7 @@ The STP demo opens the platform sign-in page; workspace access may require an ac
 
 ## Resume
 
-The Contact section includes a **View CV** button that opens assets/Deekshith-R-Resume.pdf in a new browser tab.
+The About section includes a **View CV** button that opens assets/Deekshith-R-Resume.pdf in a new browser tab. The Contact section links to LinkedIn and email.
 
 ## Other links
 
