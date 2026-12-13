@@ -153,6 +153,8 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
   display: flex;
   align-items: center;
   justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-top: 27px;
 }
 .about-actions .button {
