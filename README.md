@@ -38,11 +38,7 @@ The STP demo opens the platform sign-in page; workspace access may require an ac
 
 ## Resume
 
-The **View CV** and **Download CV** actions use the same PDF asset:
-
-assets/Deekshith-R-Resume.pdf
-
-The Resume section appears at the end of the portfolio, immediately before the footer. View CV opens the PDF in a new browser tab, and Download CV downloads that same PDF as Deekshith-R-Resume.pdf.
+The Contact section includes a **View CV** button that opens assets/Deekshith-R-Resume.pdf in a new browser tab.
 
 ## Other links
 
