@@ -1,16 +1,59 @@
 # Deekshith R — Portfolio
 
-A responsive, static portfolio website showcasing three flagship projects:
+A responsive, static portfolio website showcasing three selected projects, the HDFD credential, technical skills, contact links, and a viewable/downloadable resume PDF.
 
-- **AI Research Assistant** — academic research workflows, PDF analysis, evidence organisation, and report generation.
-- **StatusPulse** — uptime monitoring, incident tracking, notifications, and status pages.
-- **Security Testing Platform (STP)** — security assessment workflows, findings, and reporting.
+## Featured projects
 
-Dummy/practice projects are intentionally excluded.
+### AI Research Assistant
 
-The site also includes the Honours Diploma in Full Stack Development credential, a complete skills section, verified social links, email contact, a floating back-to-top control, and active-section navigation. A CV download will be added after a replacement CV is supplied and approved for public use.
+A team-developed, browser-based academic research assistant. Deekshith's documented contribution focuses on evidence verification, citation validation, and contradiction detection to improve research reliability.
 
-## Stack
+- **GitHub:** [AI Research Assistant — web-version branch](https://github.com/krish29-RJ/AI-Research-Assistant/tree/web-version)
+- **Live demo:** [AI Research Assistant](https://ai-research-assistant-two-umber.vercel.app/)
+
+The Vercel deployment serves the browser interface; it does **not** independently host the complete research engine. Full research workflows require the locally running Python helper, Ollama, and SearXNG. The web-version repository README documents setup, privacy boundaries, and the team's division of responsibilities:
+
+| Responsibility | Team member | Documented scope |
+|---|---|---|
+| Research & Tool Integration | Ripunjay Roshan | arXiv, Crossref, PDF extraction, and provider integration |
+| Agent Logic & Backend | Shivansh Goel | Planning, local AI client, and autonomous research workflow |
+| Analysis & Verification | Deekshith R | Evidence, citation, and contradiction verification |
+| UI & Report Generation | Pranav Singh | Original UI, browser integration, and report export |
+
+### PulseMonitor
+
+A platform for monitoring websites and REST APIs, tracking outages and recovery, retaining check history, and publishing public status pages.
+
+- **GitHub:** [PulseMonitor repository](https://github.com/R-Deekshith/PulseMonitor) — private repository; access is limited to authorized GitHub users.
+- **Live demo:** [PulseMonitor API](https://pulsemonitor-api.onrender.com/)
+
+### Security Testing Platform (STP)
+
+An API-only security assessment workspace integrating external security providers, with centralized findings, assessment tracking, and report exports.
+
+- **GitHub:** [STP repository](https://github.com/R-Deekshith/STP) — private repository; access is limited to authorized GitHub users.
+- **Live demo:** [Security Testing Platform](https://stp-self.vercel.app/)
+
+The STP demo opens the platform sign-in page; workspace access may require an account.
+
+## Resume
+
+The **View CV** and **Download CV** actions use the same PDF asset:
+
+assets/Deekshith-R-Resume.pdf
+
+The View CV action opens the PDF in a new browser tab. Download CV downloads that same PDF as Deekshith-R-Resume.pdf.
+
+## Other links
+
+- **GitHub profile:** https://github.com/R-Deekshith
+- **LinkedIn:** https://in.linkedin.com/in/deekshith-r-730985376
+- **Email:** 2102508735@svyasa-sas.edu.in
+- **HDFD certificate:** https://drive.google.com/file/d/1ElQb49FsYcEFHzHq60K1GfZ_f2-ZNdeD/view?usp=sharing
+
+Navigation items use in-page anchors for Projects, About, Certification, Skills, and Contact.
+
+## Stack and local preview
 
 - HTML
 - CSS
@@ -19,30 +62,26 @@ The site also includes the Honours Diploma in Full Stack Development credential,
 
 There are no runtime packages, build tools, or environment variables required.
 
-## Run locally
+Open index.html directly in a browser, or start a local server from the repository root:
 
-Open `index.html` directly in a browser, or start a small local server from the repository root:
+    python3 -m http.server 8080
 
-```bash
-python3 -m http.server 8080
-```
-
-Then visit `http://localhost:8080`.
+Then visit http://localhost:8080.
 
 ## Deploy to Vercel
 
-Import this repository into Vercel and use the repository root as the project root.
+The existing Vercel project is connected to this GitHub repository and deploys from the main branch. The repository root is the project root.
 
-- Framework preset: **Other**
-- Build command: leave empty
-- Output directory: leave empty / project root
-- Install command: leave empty
+- Framework preset: **Other** / static site
+- Build command: none
+- Output directory: repository root
+- Install command: none
 
-The included `vercel.json` applies clean URLs, basic security headers, and asset caching.
+The included vercel.json applies clean URLs, security headers, and asset caching.
 
 ## Notes
 
 - Project illustrations are original CSS/SVG artwork made for this portfolio; they are not screenshots of the actual products.
-- STP's demo link opens its public sign-in page. Access to the workspace may require an account.
-- AI Research Assistant and StatusPulse source/demo links are omitted until public destinations are confirmed.
-- Add a CV download link only after the replacement CV is supplied and approved for public use.
+- The PulseMonitor and STP GitHub repositories are private. Their supplied demo URLs remain public destinations.
+- The AI Research Assistant source link intentionally targets the web-version branch, not the desktop application's default main branch.
+- Dummy/practice projects are intentionally excluded.

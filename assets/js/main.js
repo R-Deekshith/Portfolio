@@ -19,44 +19,44 @@
     research: {
       category: "AI / RESEARCH",
       title: "AI Research Assistant",
-      description: "A research-focused application intended to support academic topic exploration, uploaded-document analysis, evidence organisation, and the preparation of structured research reports.",
+      description: "A team-developed browser-based academic research assistant. Deekshith's documented contribution focuses on evidence verification, citation validation, and contradiction detection to improve research reliability.",
       features: [
-        "Explore academic topics and organise relevant research material.",
-        "Analyse uploaded PDF documents and extract useful information.",
-        "Collect and structure evidence to support research writing.",
-        "Support online research as well as private or offline workflows where configured."
+        "Verify research evidence and citation support.",
+        "Validate citations and detect contradictions across research material.",
+        "Use the browser interface hosted on Vercel.",
+        "Run the local Python helper, Ollama, and SearXNG for full research workflows."
       ],
-      note: "The project is being developed as a web experience. A public source-code or live-demo link is not yet available from the connected project accounts.",
-      linkText: "Visit GitHub profile",
-      href: "https://github.com/R-Deekshith"
+      note: "Vercel serves the browser interface only; it does not host the complete research engine. Full research workflows require the locally running Python helper, Ollama, and SearXNG. Team responsibilities are documented in the web-version repository README.",
+      linkText: "View web-version source",
+      href: "https://github.com/krish29-RJ/AI-Research-Assistant/tree/web-version"
     },
-    statuspulse: {
+    pulsemonitor: {
       category: "MONITORING / RELIABILITY",
-      title: "StatusPulse",
-      description: "A service-status and uptime monitoring platform focused on helping teams understand service health, communicate incidents, and keep status information organised.",
+      title: "PulseMonitor",
+      description: "A platform for monitoring websites and REST APIs, tracking outages and recovery, retaining check history, and publishing public status pages.",
       features: [
-        "Monitor service availability and uptime.",
-        "Track incidents and communicate status changes.",
-        "Provide status pages for service visibility.",
-        "Support notifications and operational follow-up."
+        "Monitor websites and REST APIs.",
+        "Track outages, recovery, and check history.",
+        "Publish public status pages.",
+        "Support operational notifications."
       ],
-      note: "The source repository is private and a public StatusPulse demo link has not yet been verified.",
-      linkText: "Visit GitHub profile",
-      href: "https://github.com/R-Deekshith"
+      note: "The GitHub repository is private. The supplied live demo is publicly reachable.",
+      linkText: "Private repository",
+      href: "https://github.com/R-Deekshith/PulseMonitor"
     },
     stp: {
       category: "SECURITY / PLATFORM",
-      title: "Security Testing Platform",
-      description: "A platform for organising security assessment workflows and bringing scan results, findings, and reporting into a central workspace.",
+      title: "Security Testing Platform (STP)",
+      description: "An API-only security assessment workspace integrating external security providers, with centralized findings, assessment tracking, and report exports.",
       features: [
-        "Coordinate assessment workflows through provider integrations.",
-        "Collect and review security findings.",
-        "Organise assessment history and results.",
-        "Generate reports that make findings easier to review."
+        "Coordinate API-based security assessment workflows.",
+        "Integrate external security providers.",
+        "Centralize and review findings.",
+        "Track assessments and export reports."
       ],
-      note: "The public demo currently opens the platform's sign-in screen; access to the workspace may require an account.",
-      linkText: "Open STP demo",
-      href: "https://stp-self.vercel.app/"
+      note: "The GitHub repository is private. The public demo opens the platform sign-in page; workspace access may require an account.",
+      linkText: "Private repository",
+      href: "https://github.com/R-Deekshith/STP"
     }
   };
 
